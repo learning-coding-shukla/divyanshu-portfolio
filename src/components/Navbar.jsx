@@ -112,9 +112,10 @@ function Navbar() {
             <a
               href="/my_Resume.pdf"
               download="Divyanshu_Shukla_CV.pdf"
-              className="mt-3 flex items-center justify-center gap-2 border border-white/10 text-gray-300 px-5 py-3 rounded-full text-sm hover:border-[#B6FF5C]/40 hover:text-[#B6FF5C] transition-all"
+              className="flex items-center justify-center gap-3 border border-white/20 text-white px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base hover:border-[#B6FF5C] hover:text-[#B6FF5C] transition-all duration-300"
             >
-              Download CV <FiDownload />
+              Download CV
+              <FiDownload />
             </a>
           </motion.div>
         )}

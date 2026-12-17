@@ -67,7 +67,6 @@ function Hero() {
       <div className="hero-spotlight absolute inset-0 pointer-events-none" />
 
       <div className="max-w-7xl w-full mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-6 items-center">
-
         {/* LEFT CONTENT */}
         <motion.div
           variants={containerVariants}
@@ -99,7 +98,6 @@ function Hero() {
             <h1 className="text-[clamp(3rem,10vw,7.5rem)] font-bold leading-[0.88] tracking-[-0.07em]">
               DIVYANSHU
               <br />
-
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#B6FF5C] via-[#A1E94A] to-[#6F9F36]">
                 SHUKLA
               </span>
@@ -135,9 +133,9 @@ function Hero() {
             variants={itemVariants}
             className="text-gray-400 leading-relaxed mt-5 max-w-xl text-sm sm:text-base md:text-lg"
           >
-            I build modern web experiences, solve challenging problems,
-            and transform ideas into functional digital products.
-            Currently pursuing B.Tech in Computer Science and Engineering.
+            I build modern web experiences, solve challenging problems, and
+            transform ideas into functional digital products. Currently pursuing
+            B.Tech in Computer Science and Engineering.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -150,7 +148,6 @@ function Hero() {
               className="group flex items-center justify-center gap-3 bg-[#B6FF5C] text-black px-6 sm:px-7 py-3.5 sm:py-4 rounded-full font-semibold text-sm sm:text-base hover:bg-white transition-all duration-300"
             >
               Explore My Work
-
               <FiArrowUpRight
                 size={20}
                 className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
@@ -208,7 +205,6 @@ function Hero() {
           className="relative flex items-center justify-center min-h-[280px] sm:min-h-[380px] md:min-h-[500px] mt-4 lg:mt-0"
         >
           <div className="orb-scene relative w-full max-w-[480px] aspect-square">
-
             {/* Outer Circle */}
             <motion.div
               animate={{ rotate: 360 }}
@@ -245,7 +241,6 @@ function Hero() {
               className="absolute inset-0 flex items-center justify-center"
             >
               <div className="orb-core relative w-[58%] aspect-square rounded-full flex items-center justify-center">
-
                 <div className="absolute inset-0 rounded-full border border-[#B6FF5C]/30" />
 
                 <div className="orb-highlight absolute inset-[8%] rounded-full" />
@@ -311,7 +306,6 @@ function Hero() {
                 </div>
               </div>
             </motion.div>
-
           </div>
         </motion.div>
       </div>
