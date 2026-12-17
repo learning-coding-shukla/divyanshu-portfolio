@@ -158,7 +158,7 @@ function Hero() {
             </a>
 
             <a
-              href="/my_Resume.pdf"
+              href="/Divyanshu_Shukla_CV.pdf"
               download="Divyanshu_Shukla_CV.pdf"
               className="flex items-center justify-center gap-3 border border-white/20 text-white px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base hover:border-[#B6FF5C] hover:text-[#B6FF5C] transition-all duration-300"
             >
