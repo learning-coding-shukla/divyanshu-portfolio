@@ -110,7 +110,7 @@ function Navbar() {
 
             {/* Mobile CV Download */}
             <a
-              href="/Divyanshu_Shukla_CV.pdf"
+              href="/my_Resume.pdf"
               download="Divyanshu_Shukla_CV.pdf"
               className="mt-3 flex items-center justify-center gap-2 border border-white/10 text-gray-300 px-5 py-3 rounded-full text-sm hover:border-[#B6FF5C]/40 hover:text-[#B6FF5C] transition-all"
             >
